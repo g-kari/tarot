@@ -31,7 +31,7 @@
 		}
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "^1.69.1",
+		"@cloudflare/vite-plugin": "^1.70.2",
 		"@eslint/eslintrc": "^3",
 		"@tailwindcss/postcss": "^4",
 		"@types/node": "^26.0.0",
