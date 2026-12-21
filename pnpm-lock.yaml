@@ -36,8 +36,8 @@ importers:
         specifier: ^19.2.4
         version: 19.3.1(react@19.3.1)
       vinext:
-        specifier: ^1.4.8
-        version: 1.4.8(@types/node@26.6.12)(@vitejs/plugin-react@6.2.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0))
+        specifier: ^1.4.9
+        version: 1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.2.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0))
       vite:
         specifier: ^8.4.2
         version: 8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)
@@ -2749,8 +2749,8 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vinext@1.4.8:
-    resolution: {integrity: sha512-qzK4UXRLZqwldcbJ5cJ4eYwkz31qiUDfSj/UxLdaZgl0Z5JJwBvncbWrpS7ibDnq7TYrzGzVH403gaFMh/pUiA==}
+  vinext@1.4.9:
+    resolution: {integrity: sha512-/dInJs+oOT9JSmIJX5lyn93VTMBPXLcRJa/wEJ+boq+Tz8/mcw9rgFprsjuxsk2Ff8jPpAFW+GghUVcOOEzqbA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -5672,7 +5672,7 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vinext@1.4.8(@types/node@26.6.12)(@vitejs/plugin-react@6.2.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)):
+  vinext@1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.2.1(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)):
     dependencies:
       '@unpic/react': 1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@vercel/og': 1.0.3(@types/node@26.6.12)
